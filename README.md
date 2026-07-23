@@ -73,4 +73,4 @@ src/
 
 ## License
 
-MIT — for educational use as companion code to the book.
+ — for educational use as companion code.
