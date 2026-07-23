@@ -1,0 +1,15 @@
+[package]
+name = "ferris-lang"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <your@email.com>"]
+description = "A scripting language built from scratch in Rust"
+license = "MIT"
+readme = "README.md"
+
+[[bin]]
+name = "ferris-lang"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
